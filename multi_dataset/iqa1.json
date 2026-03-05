@@ -1,0 +1,1602 @@
+{
+ "100_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "101_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "102_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "103_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "104_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "105_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "106_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "107_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "108_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "109_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "10_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 60
+ },
+ "110_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "111_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "112_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "113_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "114_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 34
+ },
+ "115_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "116_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "117_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "118_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 29
+ },
+ "119_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 23
+ },
+ "11_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "120_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "121_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "122_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "123_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "124_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "125_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "126_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "127_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 33
+ },
+ "128_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "129_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "12_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 48
+ },
+ "130_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "131_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 39
+ },
+ "132_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "133_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "134_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "135_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "136_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "137_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "138_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "139_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "13_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "140_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "141_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 43
+ },
+ "142_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "143_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "144_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "145_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "146_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "147_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "148_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "149_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "14_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "150_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "151_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "152_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "153_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "154_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 32
+ },
+ "155_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "156_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "157_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "158_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "159_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "15_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "160_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "161_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "162_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "163_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "164_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "165_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "166_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "167_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "168_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "169_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "16_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "170_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "171_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "172_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "173_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "174_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "175_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 29
+ },
+ "176_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "177_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "178_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "179_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "17_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "180_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "181_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 17
+ },
+ "182_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "183_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 14
+ },
+ "184_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "185_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "186_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "187_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "188_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "189_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "18_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 48
+ },
+ "190_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "191_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "192_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 23
+ },
+ "193_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "194_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 19
+ },
+ "195_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "196_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "197_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "198_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "199_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 48
+ },
+ "19_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 48
+ },
+ "1_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "200_jpeg_q5.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "201_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "202_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "203_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "204_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "205_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "206_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "207_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "208_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "209_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "20_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "210_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "211_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "212_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "213_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "214_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "215_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "216_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "217_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "218_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "219_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "21_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "220_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "221_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "222_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "223_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "224_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "225_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "226_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "227_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "228_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "229_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "22_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "230_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "231_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "232_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "233_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "234_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "235_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "236_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "237_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "238_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "239_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "23_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "240_jpeg_q7.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "241_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "242_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 56
+ },
+ "243_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "244_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "245_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "246_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "247_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "248_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "249_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "24_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "250_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "251_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "252_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 53
+ },
+ "253_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 48
+ },
+ "254_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "255_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "256_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "257_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 35
+ },
+ "258_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "259_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "25_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 78
+ },
+ "260_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "261_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "262_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "263_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "264_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "265_speckle_0.2.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "266_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "267_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "268_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "269_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "26_gauss_sigma1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "270_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 66
+ },
+ "271_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "272_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "273_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "274_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "275_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "276_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "277_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 69
+ },
+ "278_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "279_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "27_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "280_speckle_0.2.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "281_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "282_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "283_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "284_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "285_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "286_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 23
+ },
+ "287_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 23
+ },
+ "288_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "289_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "28_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "290_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "291_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "292_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "293_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "294_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "295_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "296_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "297_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "298_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "299_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "29_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 83
+ },
+ "2_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 90
+ },
+ "300_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "301_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "302_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "303_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "304_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "305_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "306_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 37
+ },
+ "307_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "308_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "309_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "30_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "310_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "311_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "312_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 27
+ },
+ "313_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "314_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "315_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "316_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "317_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "318_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "319_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 38
+ },
+ "31_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "320_speckle_0.5.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "321_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "322_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "323_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "324_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "325_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "326_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "327_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "328_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "329_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "32_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "330_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 66
+ },
+ "331_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "332_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "333_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "334_white_0.1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "335_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "336_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "337_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "338_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "339_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "33_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "340_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 45
+ },
+ "341_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "342_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "343_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "344_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "345_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "346_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "347_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "348_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "349_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "34_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "350_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "351_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "352_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "353_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "354_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 40
+ },
+ "355_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 57
+ },
+ "356_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "357_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "358_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "359_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "35_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 90
+ },
+ "360_white_0.1.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "361_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "362_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "363_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "364_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "365_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "366_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "367_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "368_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "369_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 28
+ },
+ "36_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "370_white_0.2.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "379.JPG": {
+  "quality": "High",
+  "score": 85
+ },
+ "37_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 90
+ },
+ "389.JPG": {
+  "quality": "High",
+  "score": 90
+ },
+ "38_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 77
+ },
+ "399.JPG": {
+  "quality": "High",
+  "score": 72
+ },
+ "39_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 78
+ },
+ "3_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 95
+ },
+ "40_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "410.JPG": {
+  "quality": "High",
+  "score": 85
+ },
+ "41_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "420.JPG": {
+  "quality": "High",
+  "score": 75
+ },
+ "42_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "430.JPG": {
+  "quality": "High",
+  "score": 80
+ },
+ "43_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "440.JPG": {
+  "quality": "High",
+  "score": 82
+ },
+ "44_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "450.JPG": {
+  "quality": "High",
+  "score": 70
+ },
+ "45_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "460.JPG": {
+  "quality": "High",
+  "score": 77
+ },
+ "46_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "470.JPG": {
+  "quality": "High",
+  "score": 90
+ },
+ "47_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "480.JPG": {
+  "quality": "High",
+  "score": 85
+ },
+ "48_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "490.JPG": {
+  "quality": "High",
+  "score": 85
+ },
+ "49_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "4_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "500.JPG": {
+  "quality": "High",
+  "score": 70
+ },
+ "50_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "510.JPG": {
+  "quality": "High",
+  "score": 73
+ },
+ "51_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "520.JPG": {
+  "quality": "High",
+  "score": 75
+ },
+ "52_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "530.JPG": {
+  "quality": "High",
+  "score": 78
+ },
+ "53_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "540.JPG": {
+  "quality": "High",
+  "score": 80
+ },
+ "54_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "550.JPG": {
+  "quality": "High",
+  "score": 70
+ },
+ "55_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 69
+ },
+ "560.JPG": {
+  "quality": "High",
+  "score": 80
+ },
+ "56_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "570.JPG": {
+  "quality": "High",
+  "score": 78
+ },
+ "57_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "580.JPG": {
+  "quality": "High",
+  "score": 73
+ },
+ "58_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "590.jpg": {
+  "quality": "High",
+  "score": 95
+ },
+ "59_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "5_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 88
+ },
+ "600.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "60_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "610.jpg": {
+  "quality": "High",
+  "score": 95
+ },
+ "61_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "620.jpg": {
+  "quality": "High",
+  "score": 100
+ },
+ "62_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "630.jpg": {
+  "quality": "High",
+  "score": 100
+ },
+ "63_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 55
+ },
+ "640.jpg": {
+  "quality": "High",
+  "score": 99
+ },
+ "64_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "650.jpg": {
+  "quality": "High",
+  "score": 98
+ },
+ "65_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 60
+ },
+ "660.jpg": {
+  "quality": "High",
+  "score": 80
+ },
+ "66_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 50
+ },
+ "670.jpg": {
+  "quality": "High",
+  "score": 100
+ },
+ "67_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "68_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "69_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 68
+ },
+ "6_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 87
+ },
+ "70_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "71_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 70
+ },
+ "72_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "73_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 67
+ },
+ "74_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "75_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 58
+ },
+ "76_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 65
+ },
+ "77_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 66
+ },
+ "78_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 66
+ },
+ "79_gauss_sigma3.jpg": {
+  "quality": "Low",
+  "score": 66
+ },
+ "7_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 73
+ },
+ "80_gauss_sigma3.jpg": {
+  "quality": "High",
+  "score": 79
+ },
+ "81_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "82_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 30
+ },
+ "83_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "84_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 25
+ },
+ "85_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "86_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "87_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 15
+ },
+ "88_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 12
+ },
+ "89_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 12
+ },
+ "8_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 75
+ },
+ "90_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 11
+ },
+ "91_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 18
+ },
+ "92_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "93_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 12
+ },
+ "94_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 12
+ },
+ "95_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 12
+ },
+ "96_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 10
+ },
+ "97_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 9
+ },
+ "98_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 17
+ },
+ "99_jpeg_q3.jpg": {
+  "quality": "Low",
+  "score": 20
+ },
+ "9_gauss_sigma1.jpg": {
+  "quality": "High",
+  "score": 70
+ }
+}
